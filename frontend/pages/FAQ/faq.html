@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frequently Asked Questions | YallaOut</title>
+    <meta
+      name="description"
+      content="Answers to common questions about booking activities, paying, cancelling and joining trips with YallaOut."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../../assets/images/favicon.png" sizes="any" />
+    <link rel="stylesheet" href="../../components/header-footer.css" />
+    <link rel="stylesheet" href="../payment/payment.css" />
+    <link rel="stylesheet" href="faq.css" />
+  </head>
+  <body>
+    <script src="../../components/js/icons.js" defer></script>
+    <script src="../../components/js/data.js" defer></script>
+    <script src="../../components/js/header.js" defer></script>
+
+    <section class="pay-hero">
+      <div class="wrap">
+        <p class="eyebrow">Help Centre</p>
+        <h1>Frequently <em>asked questions.</em></h1>
+        <p>
+          Quick answers about booking, paying and joining activities across
+          Algeria.
+        </p>
+      </div>
+    </section>
+
+    <main class="wrap page faq-page">
+      <article class="card form-card">
+        <h2>How can we <em>help?</em></h2>
+        <p class="sub">
+          Search below or pick a topic. Can't find your answer?
+          <a href="../contact/contact.html">Contact our team</a>.
+        </p>
+
+        <div class="faq-search">
+          <label for="faqSearch" class="sr-only">Search questions</label>
+          <input
+            type="search"
+            id="faqSearch"
+            placeholder="Search, e.g. refund, BaridiMob, meeting point"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="faq-tabs" role="group" aria-label="Filter by topic">
+          <button
+            type="button"
+            class="faq-tab is-active"
+            data-cat="all"
+            aria-pressed="true"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            class="faq-tab"
+            data-cat="booking"
+            aria-pressed="false"
+          >
+            Booking
+          </button>
+          <button
+            type="button"
+            class="faq-tab"
+            data-cat="payment"
+            aria-pressed="false"
+          >
+            Payment
+          </button>
+          <button
+            type="button"
+            class="faq-tab"
+            data-cat="cancel"
+            aria-pressed="false"
+          >
+            Cancellations
+          </button>
+          <button
+            type="button"
+            class="faq-tab"
+            data-cat="activity"
+            aria-pressed="false"
+          >
+            On the day
+          </button>
+        </div>
+
+        <p
+          class="faq-status"
+          id="faqStatus"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item" data-cat="booking">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a1"
+                id="q1"
+              >
+                How do I book an activity?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a1" role="region" aria-labelledby="q1">
+              <div>
+                <p>
+                  Choose an activity, pick your date and number of participants,
+                  then fill in your details on the booking page and pay. You'll
+                  receive a confirmation by email once the booking is validated.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="booking">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a2"
+                id="q2"
+              >
+                Do I need an account to book?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a2" role="region" aria-labelledby="q2">
+              <div>
+                <p>
+                  No. You only need your full name, a valid email address and a
+                  reachable Algerian mobile number so we can send your
+                  confirmation and organizer updates.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="booking">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a3"
+                id="q3"
+              >
+                Is my booking confirmed straight away?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a3" role="region" aria-labelledby="q3">
+              <div>
+                <p>
+                  Bank card payments are confirmed immediately after
+                  authorization. BaridiMob / CCP transfers stay pending while we
+                  verify your receipt; your spot is held during that time.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="booking">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a4"
+                id="q4"
+              >
+                Can I book for a group or for friends?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a4" role="region" aria-labelledby="q4">
+              <div>
+                <p>
+                  Yes. Select the number of participants when booking. The
+                  person who books is the main contact and receives the
+                  confirmation and any organizer updates for the whole group.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="payment">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a5"
+                id="q5"
+              >
+                Which payment methods do you accept?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a5" role="region" aria-labelledby="q5">
+              <div>
+                <p>
+                  Bank cards (CIB and Edahabia) and BaridiMob / CCP transfers.
+                  All prices and fees are shown in Algerian Dinars (DA) before
+                  you pay.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="payment">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a6"
+                id="q6"
+              >
+                How does a BaridiMob / CCP transfer work?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a6" role="region" aria-labelledby="q6">
+              <div>
+                <p>
+                  Transfer the exact total shown at checkout, then upload a
+                  clear screenshot or PDF of the receipt. Once we verify it, you
+                  receive your confirmation by email.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="payment">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a7"
+                id="q7"
+              >
+                My card payment failed. What should I do?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a7" role="region" aria-labelledby="q7">
+              <div>
+                <p>
+                  Check that online payments are enabled on your card and that
+                  your balance covers the total, then try again. If the problem
+                  continues, try BaridiMob / CCP or
+                  <a href="../contact/contact.html">contact us</a> with your
+                  name and the activity you were booking.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="cancel">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a8"
+                id="q8"
+              >
+                Can I cancel my booking?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a8" role="region" aria-labelledby="q8">
+              <div>
+                <p>
+                  Yes. Cancel at least 48 hours before the start time for a full
+                  refund of the ticket price. Later cancellations and no-shows
+                  are non-refundable unless the activity listing says otherwise.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="cancel">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a9"
+                id="q9"
+              >
+                What if the organizer cancels?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a9" role="region" aria-labelledby="q9">
+              <div>
+                <p>
+                  If an activity is cancelled because of weather, safety or
+                  organizer circumstances, you can choose a 100% refund or free
+                  rescheduling.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="cancel">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a10"
+                id="q10"
+              >
+                How do I cancel or change a booking?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a10" role="region" aria-labelledby="q10">
+              <div>
+                <p>
+                  <a href="../contact/contact.html">Send us a message</a> using
+                  the topic "Cancellation or refund" and include your booking
+                  reference. We'll reply with the next steps.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="activity">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a11"
+                id="q11"
+              >
+                When should I arrive?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a11" role="region" aria-labelledby="q11">
+              <div>
+                <p>
+                  Be at the meeting point at least 15 minutes before departure.
+                  The location is in your confirmation email.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="activity">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a12"
+                id="q12"
+              >
+                Is it safe? What should I bring?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a12" role="region" aria-labelledby="q12">
+              <div>
+                <p>
+                  Guides give safety instructions at the start, and you should
+                  follow them throughout. Each activity page lists what to wear
+                  and bring, such as water, sun protection or hiking shoes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-cat="activity">
+            <h3>
+              <button
+                type="button"
+                class="faq-q"
+                aria-expanded="false"
+                aria-controls="a13"
+                id="q13"
+              >
+                I have a question for the organizer. Who do I ask?<span
+                  class="faq-icon"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="a13" role="region" aria-labelledby="q13">
+              <div>
+                <p>
+                  Organizer contact details come with your confirmation. For
+                  anything else,
+                  <a href="../contact/contact.html">write to us</a> and we'll
+                  pass it on.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-empty" id="faqEmpty" hidden>
+          <h3>No matching questions</h3>
+          <p>Try a different word, or send us your question directly.</p>
+        </div>
+
+        <div class="faq-footer-actions">
+          <a class="cta" href="../contact/contact.html">Contact us</a>
+        </div>
+      </article>
+    </main>
+
+    <script src="../../components/js/footer.js" defer></script>
+    <script src="faq.js" defer></script>
+  </body>
+</html>
